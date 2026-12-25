@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controle do Braço Robótico</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Controle do Braço Robótico</h1>
+        <p class="subtitle">Raspberry Pi 4B + HW-170 (PCA9685) + 5x HS-422</p>
+      </div>
+      <div class="status" id="status">Conectando...</div>
+    </header>
+
+    <section class="actions">
+      <button id="btn-home" class="btn primary">Posição inicial (Home)</button>
+      <button id="btn-relax" class="btn danger">Relaxar servos</button>
+      <button id="btn-shutdown" class="btn danger">Desligar robô</button>
+      <span class="hint">Dica: mova um slider por vez e calibre os limites em <code>config.py</code>.</span>
+    </section>
+
+    <section id="sliders" class="sliders" aria-live="polite">
+      <!-- Sliders gerados pelo JS -->
+    </section>
+
+    <footer class="footer">
+      <p>Use fonte externa 5V (5A) no V+ do HW-170 e terra comum com o Raspberry Pi. Não alimente servos pelo 5V do Pi.</p>
+    </footer>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
